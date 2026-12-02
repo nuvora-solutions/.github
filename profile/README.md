@@ -83,9 +83,31 @@ Co-Founder | Full Stack Developer
 
 ---
 
+
 ## Nuestro portafolio
 
 Explora nuestros proyectos y descubre cómo aplicamos nuestros conocimientos para construir soluciones tecnológicas.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Habitat+</h3>
+      <p><em>Aplicación móvil · Gestión residencial</em></p>
+      <p>Aplicación móvil para la administración de condominios y comunidades residenciales. Integra la gestión de residentes, reservas, parqueos, reportes y comunicación entre residentes y administradores.</p>
+      <p><strong>Tecnologías</strong></p>
+      <p>Kotlin · Jetpack Compose · Firebase Authentication · Cloud Firestore · Room</p>
+      <a href="https://github.com/nuvora-solutions/HabitatPlus">Ver repositorio</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Banca Aurora Online</h3>
+      <p><em>Aplicación web · Banca digital</em></p>
+      <p>Plataforma demostrativa de banca digital que integra interfaces para transferencias, pagos, tarjetas, préstamos, movimientos y administración de productos financieros.</p>
+      <p><strong>Tecnologías</strong></p>
+      <p>HTML · CSS · JavaScript</p>
+      <a href="https://github.com/nuvora-solutions/BANCA_AURORA_ONLINE_DEMO">Ver repositorio</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
